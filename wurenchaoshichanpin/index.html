@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>无人超市产品采购方案_智能无人零售采购清单_无人店设备配置指南</title>
+<meta name="description" content="面向社区与商圈无人超市的产品采购方案，提供智能货柜、扫码结算、安防监控、补货系统等设备清单与预算配置建议，含选型要点与落地流程。">
+<meta name="keywords" content="无人超市产品采购方案,智能无人零售,无人店设备配置">
+<link rel="canonical" href="https://www.wurenchaoshi.cn/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="无人超市产品采购方案_智能无人零售采购清单">
+<meta property="og:description" content="提供无人超市产品采购方案，覆盖智能货柜、结算终端、安防与补货设备的选型、预算与交付流程。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "芯选智便利",
+  "alternateName": "无人超市产品采购方案",
+  "url": "https://www.wurenchaoshi.cn/",
+  "description": "专注无人超市产品采购方案与智能无人零售设备配置的采购服务品牌。",
+  "foundingDate": "2019-06-18",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressRegion": "浙江",
+    "addressLocality": "杭州",
+    "streetAddress": "滨江区智慧路 88 号"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "400-880-6688",
+    "contactType": "采购咨询",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#1f6f6b;
+  --primary-dark:#14524f;
+  --primary-soft:#e6f2f0;
+  --accent:#e08a3c;
+  --accent-soft:#fdf1e3;
+  --ink:#1c2b2a;
+  --muted:#5b6b69;
+  --line:#d8e2e0;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,60,58,.08);
+  --shadow-hover:0 12px 34px rgba(20,60,58,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,0.6vw + 13.6px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{margin:0 0 .6em;line-height:1.3;font-weight:700;letter-spacing:.2px;}
+p{margin:0 0 1em;}
+ul{margin:0;padding:0;list-style:none;}
+.container{width:min(1160px,92vw);margin-inline:auto;}
+
+/* 顶部提示条 */
+.topbar{
+  background:var(--primary-dark);
+  color:#dff1ef;
+  font-size:.82rem;
+  padding:.45rem 0;
+  text-align:center;
+}
+.topbar strong{color:#ffd9a8;}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--primary-dark);}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--primary),#37a39c);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;
+  box-shadow:0 4px 12px rgba(31,111,107,.35);
+}
+nav.main ul{display:flex;gap:1.2rem;font-size:.94rem;}
+nav.main a{
+  padding:.3rem .1rem;border-bottom:2px solid transparent;
+  color:var(--muted);transition:color .2s,border-color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{color:var(--primary);border-color:var(--primary);outline:none;}
+nav.main a.active{color:var(--primary);border-color:var(--primary);font-weight:600;}
+.nav-cta{
+  background:var(--accent);color:#fff;padding:.5rem 1.05rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;transition:transform .2s,box-shadow .2s;
+  box-shadow:0 4px 12px rgba(224,138,60,.32);
+}
+.nav-cta:hover,.nav-cta:focus-visible{transform:translateY(-2px);box-shadow:0 8px 18px rgba(224,138,60,.42);outline:none;}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:9px;
+  width:42px;height:38px;cursor:pointer;padding:0;
+}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--primary-dark);margin:4px auto;transition:.25s;}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+  background:linear-gradient(160deg,#eef7f6 0%,#f8fbfa 55%,#fdf3e7 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(31,111,107,.14),transparent 68%);pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+  position:relative;z-index:1;
+}
+.badge{
+  display:inline-block;background:var(--primary-soft);color:var(--primary-dark);
+  font-size:.8rem;font-weight:600;padding:.28rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.65rem,3.6vw,2.5rem);color:var(--primary-dark);}
+.hero .lead{color:var(--muted);font-size:1.02rem;max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:10px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(31,111,107,.3);}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 10px 22px rgba(31,111,107,.38);outline:none;}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--primary);transform:translateY(-2px);outline:none;}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .6s ease;}
+.hero-figure:hover img{transform:scale(1.04);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;}
+.hero-stats div{min-width:96px;}
+.hero-stats b{display:block;font-size:1.45rem;color:var(--primary);line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:var(--muted);}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+.section-head{max-width:720px;margin-bottom:2rem;}
+.section-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase;
+  display:block;margin-bottom:.4rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.7vw,1.95rem);color:var(--primary-dark);}
+.section-head p{color:var(--muted);margin:0;}
+
+/* 方案特点 */
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;}
+.feat-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.feat-card:hover,.feat-card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bfd9d5;}
+.feat-card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:var(--primary-soft);color:var(--primary);margin-bottom:.8rem;
+}
+.feat-card h3{font-size:1.05rem;margin-bottom:.35rem;}
+.feat-card p{font-size:.9rem;color:var(--muted);margin:0;}
+
+/* 采购清单（筛选 + 卡片） */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem;
+}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem 1.05rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .2s;font-family:inherit;
+}
+.tag-btn:hover{border-color:var(--primary);color:var(--primary);}
+.tag-btn[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;background:#fff;
+  min-width:min(280px,100%);
+}
+.search-box input{
+  border:none;outline:none;font:inherit;font-size:.88rem;padding:.25rem;flex:1;background:transparent;color:var(--ink);
+}
+.search-box input::placeholder{color:#9aabaa;}
+.search-box:focus-within{border-color:var(--primary);box-shadow:0 0 0 3px rgba(31,111,107,.12);}
+.filter-empty{
+  display:none;padding:1rem;text-align:center;color:var(--muted);font-size:.9rem;
+  background:var(--primary-soft);border-radius:10px;
+}
+.filter-empty.show{display:block;}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:1.2rem;}
+.prod{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.prod:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.prod.hide{display:none;}
+.prod-img{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--primary-soft);}
+.prod-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.prod:hover .prod-img img{transform:scale(1.06);}
+.prod-cat{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(20,82,79,.86);color:#fff;
+  font-size:.72rem;padding:.16rem .6rem;border-radius:999px;
+}
+.prod-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.prod-body h3{font-size:1.02rem;margin-bottom:.3rem;}
+.prod-body p{font-size:.86rem;color:var(--muted);flex:1;margin-bottom:.8rem;}
+.prod-meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:var(--muted);}
+.price{color:var(--accent);font-weight:700;font-size:.98rem;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.24rem .68rem;
+  font-size:.78rem;cursor:pointer;color:var(--muted);display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .2s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600;}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;counter-reset:step;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;position:relative;overflow:hidden;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;right:.8rem;top:.2rem;font-size:2.6rem;font-weight:800;
+  color:var(--primary-soft);
+}
+.step h3{font-size:1rem;color:var(--primary-dark);}
+.step p{font-size:.88rem;color:var(--muted);margin:0;position:relative;}
+
+/* 预算 + 互动 */
+.budget{
+  background:linear-gradient(150deg,var(--primary-dark),#1f6f6b 70%,#2c8880);
+  color:#eaf6f4;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+}
+.budget h2{color:#fff;}
+.budget .section-head p{color:#bfe0dc;}
+.budget-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin:1.4rem 0 1.6rem;}
+.budget-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1.1rem;text-align:center;
+}
+.budget-card b{display:block;font-size:1.5rem;color:#ffd9a8;line-height:1.25;}
+.budget-card span{font-size:.82rem;color:#c9e6e2;}
+.budget-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn-light{background:rgba(255,255,255,.94);color:var(--primary-dark);}
+.btn-light:hover,.btn-light:focus-visible{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.22);outline:none;}
+.btn-outline{background:transparent;color:#eaf6f4;border:1px solid rgba(255,255,255,.45);}
+.btn-outline:hover,.btn-outline:focus-visible{border-color:#fff;background:rgba(255,255,255,.12);outline:none;}
+.btn-outline.saved{background:#ffd9a8;color:var(--primary-dark);border-color:#ffd9a8;font-weight:700;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:860px;}
+details.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+details.faq[open]{border-color:var(--primary);box-shadow:var(--shadow);}
+details.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;font-size:.96rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;list-style:none;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{
+  content:"+";font-size:1.3rem;color:var(--primary);transition:transform .25s;line-height:1;
+}
+details.faq[open] summary::after{transform:rotate(45deg);}
+details.faq .faq-body{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.9rem;}
+
+/* 联系 */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:start;}
+.contact-panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;
+}
+.contact-panel h3{color:var(--primary-dark);}
+.info-list li{
+  display:flex;gap:.7rem;padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;
+}
+.info-list li:last-child{border-bottom:none;}
+.info-list .lab{color:var(--muted);min-width:70px;}
+.info-list .val{color:var(--ink);font-weight:600;}
+.contact-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.contact-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* 页脚 */
+footer.site{
+  background:#122a29;color:#c7d9d7;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:1.8rem;}
+footer.site h4{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+footer.site p,footer.site li{font-size:.86rem;color:#a8c0bd;}
+footer.site li{padding:.22rem 0;}
+footer.site a:hover,footer.site a:focus-visible{color:#ffd9a8;outline:none;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.8rem;color:#8fa8a5;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(31,111,107,.4);opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:all .3s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--primary-dark);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(18,42,41,.94);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:all .3s;z-index:80;white-space:nowrap;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 媒体查询 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-figure{order:-1;}
+  .contact-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:0 12px 24px rgba(20,60,58,.1);
+  }
+  nav.main.open{max-height:340px;}
+  nav.main ul{flex-direction:column;gap:0;padding:.6rem 4vw 1rem;}
+  nav.main li{border-bottom:1px solid var(--line);}
+  nav.main a{display:block;padding:.75rem .2rem;border-bottom:none;}
+  nav.main a:hover,nav.main a:focus-visible{color:var(--primary);}
+  nav.main a.active{border-bottom:none;background:var(--primary-soft);padding-left:.7rem;border-radius:8px;}
+  .nav-cta{display:none;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .hero-stats{gap:1.1rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+}
+@media (max-width:480px){
+  .hero-actions .btn{width:100%;justify-content:center;}
+  .budget-grid{grid-template-columns:1fr 1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">2026 年无人超市升级采购季 · 整店设备预算与清单免费测算 <strong>400-880-6688</strong></div>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo"><span class="mark">芯</span>芯选智便利</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#scheme">方案要点</a></li>
+        <li><a href="#list">采购清单</a></li>
+        <li><a href="#flow">落地流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系采购</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="nav-cta">获取采购报价</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">关于我们真实的无人零售经验</span>
+        <h1>无人超市产品采购方案</h1>
+        <p class="lead">从门店面积、客流模型到设备清单与预算拆分，我们为你整理一套可执行的无人超市产品采购方案。覆盖智能货柜、扫码结算终端、远程安防、补货与温控设备，逐项说明选型理由与替代档位，帮助你在有限预算里把每一分钱花在关键环节上。</p>
+        <div class="hero-actions">
+          <a href="#list" class="btn btn-primary">查看采购清单</a>
+          <a href="#flow" class="btn btn-ghost">了解落地流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>260+</b><span>已交付无人店项目</span></div>
+          <div><b>9 类</b><span>核心设备品类</span></div>
+          <div><b>15 天</b><span>标准交付周期</span></div>
+          <div><b>24h</b><span>远程响应时效</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=1000&q=80" alt="无人超市内智能货柜与扫码结算设备布置实景" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 方案要点 -->
+  <section id="scheme">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Scheme</span>
+        <h2>无人超市产品采购方案的四条判断主线</h2>
+        <p>采购不是比价清单的堆叠。以下四个维度决定了这套无人超市设备能否稳定跑起来、跑得久。</p>
+      </div>
+      <div class="feat-grid">
+        <article class="feat-card">
+          <div class="ico">◎</div>
+          <h3>按业态定配置</h3>
+          <p>社区型以高频日用刚需为主，货柜敞开式更高效；商圈型需兼顾零食饮品与文创，混合式货柜与展示型陈列更合适。</p>
+        </article>
+        <article class="feat-card">
+          <div class="ico">⚡</div>
+          <h3>按客流定容量</h3>
+          <p>日客流 150 人以下建议 6 组货柜起步，300 人以上需增加补货频次并配套后仓，避免高峰期缺货空柜影响体验。</p>
+        </article>
+        <article class="feat-card">
+          <div class="ico">⚙</div>
+          <h3>按预算定档位</h3>
+          <p>结算与安防是不可压缩项，广告屏、灯箱等展示设备可按阶段追加，首期不必一次性配齐。</p>
+        </article>
+        <article class="feat-card">
+          <div class="ico">↻</div>
+          <h3>按运维定接口</h3>
+          <p>设备协议统一、远程运维可管、故障件可单独更换，是后期降低人工成本的关键，采购前务必确认接口标准。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 采购清单 -->
+  <section id="list" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">List</span>
+        <h2>无人超市核心设备采购清单</h2>
+        <p>按品类筛选或直接搜索设备名称，查看参考预算与配置说明。价格为首期整店单组参考值，实际以面积与型号为准。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="tag-btn" data-cat="all" aria-pressed="true">全部设备</button>
+        <button class="tag-btn" data-cat="货柜" aria-pressed="false">智能货柜</button>
+        <button class="tag-btn" data-cat="结算" aria-pressed="false">结算终端</button>
+        <button class="tag-btn" data-cat="安防" aria-pressed="false">安防监控</button>
+        <button class="tag-btn" data-cat="运维" aria-pressed="false">补货运维</button>
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="prodSearch" placeholder="搜索设备名称或用途" aria-label="搜索采购清单设备">
+        </div>
+      </div>
+      <p class="filter-empty" id="filterEmpty">没有匹配的设备，请更换关键词或选择其他品类。</p>
+
+      <div class="product-grid" id="productGrid">
+
+        <article class="prod" data-cat="货柜" data-name="智能敞开式货柜 生鲜冷藏柜">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1556742212-5b321f3c261b?auto=format&fit=crop&w=700&q=80" alt="智能敞开式无人超市货柜顶部摄像头识别商品" loading="lazy">
+            <span class="prod-cat">智能货柜</span>
+          </div>
+          <div class="prod-body">
+            <h3>敞开式智能货柜</h3>
+            <p>顶部双目识别 + 重力感应双保险，取物即记账，适合零食、饮料、日用品的快节奏取放。</p>
+            <div class="prod-meta">
+              <span class="price">¥ 6,800 起</span>
+              <button class="like-btn" data-like><span aria-hidden="true">♥</span> <span class="num">36</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="货柜" data-name="智能温控生鲜柜 冷藏冷冻">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1583258292688-d0213dc5a3a8?auto=format&fit=crop&w=700&q=80" alt="无人超市冷藏智能货柜陈列饮品与生鲜" loading="lazy">
+            <span class="prod-cat">智能货柜</span>
+          </div>
+          <div class="prod-body">
+            <h3>温控生鲜智能柜</h3>
+            <p>2—8℃ 精准控温，玻璃门防雾设计，支持冷柜温控告警与远程调温，扩展无人店品类边界。</p>
+            <div class="prod-meta">
+              <span class="price">¥ 11,500 起</span>
+              <button class="like-btn" data-like><span aria-hidden="true">♥</span> <span class="num">28</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="结算" data-name="扫码结算终端 自助收银机">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=80" alt="顾客在无人超市扫码结算终端前完成自助支付" loading="lazy">
+            <span class="prod-cat">结算终端</span>
+          </div>
+          <div class="prod-body">
+            <h3>扫码结算终端</h3>
+            <p>扫码 + 人脸双通道，支持微信、支付宝、会员码，3 秒完成一笔结算，柜体内置防窥膜。</p>
+            <div class="prod-meta">
+              <span class="price">¥ 4,200 起</span>
+              <button class="like-btn" data-like><span aria-hidden="true">♥</span> <span class="num">41</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="结算" data-name="自动闸机门禁 智能门锁">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=700&q=80" alt="无人超市入口自动门禁闸机与扫码进店提示" loading="lazy">
+            <span class="prod-cat">结算终端</span>
+          </div>
+          <div class="prod-body">
+            <h3>无人店入口闸机</h3>
+            <p>扫码进店、会员识别、离店自动扣款联动，含防尾随检测，可选单通道或双通道配置。</p>
+            <div class="prod-meta">
+              <span class="price">¥ 5,600 起</span>
+              <button class="like-btn" data-like><span aria-hidden="true">♥</span> <span class="num">19</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="安防" data-name="高清监控摄像头 行为识别">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=700&q=80" alt="无人超市天花板高清监控摄像头与补光灯" loading="lazy">
+            <span class="prod-cat">安防监控</span>
+          </div>
+          <div class="prod-body">
+            <h3>高清监控与行为识别</h3>
+            <p>400 万像素半球机全覆盖，异常拿取与长时间停留触发告警，录像云端留存 30 天。</p>
+            <div class="prod-meta">
+              <span class="price">¥ 1,280 起</span>
+              <button class="like-btn" data-like><span aria-hidden="true">♥</span> <span class="num">33</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="安防" data-name="声光报警器 远程语音喊话">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1633114128174-2f8aa49759b0?auto=format&fit=crop&w=700&q=80" alt="无人超市墙面的声光报警与远程语音装置" loading="lazy">
+            <span class="prod-cat">安防监控</span>
+          </div>
+          <div class="prod-body">
+            <h3>声光报警与远程喊话</h3>
+            <p>联动监控触发语音提示，夜间可播放温控与关门提醒，减少误拿与滞留风险。</p>
+            <div class="prod-meta">
+              <span class="price">¥ 860 起</span>
+              <button class="like-btn" data-like><span aria-hidden="true">♥</span> <span class="num">17</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="运维" data-name="智能补货看板 库存管理系统">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=700&q=80" alt="运营人员在平板电脑上查看无人超市库存与补货看板" loading="lazy">
+            <span class="prod-cat">补货运维</span>
+          </div>
+          <div class="prod-body">
+            <h3>智能补货看板</h3>
+            <p>实时库存、缺货预警、热销排行与补货路线推荐，一个后台管理多家门店与多个货柜。</p>
+            <div class="prod-meta">
+              <span class="price">¥ 3,900 起</span>
+              <button class="like-btn" data-like><span aria-hidden="true">♥</span> <span class="num">25</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="运维" data-name="远程运维网关 故障监测">
+          <div class="prod-img">
+            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=700&q=80" alt="无人超市配电箱内的远程运维网关与线路" loading="lazy">
+            <span class="prod-cat">补货运维</span>
+          </div>
+          <div class="prod-body">
+            <h3>远程运维网关</h3>
+            <p>断电、断网、柜门异常自动上报，支持远程重启与固件升级，降低上门维修频次。</p>
+            <div class="prod-meta">
+              <span class="price">¥ 1,650 起</span>
+              <button class="like-btn" data-like><span aria-hidden="true">♥</span> <span class="num">22</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 落地流程 -->
+  <section id="flow">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Process</span>
+        <h2>从需求确认到正常营业的四个阶段</h2>
+        <p>一套完整的无人超市产品采购方案，通常在 15 个工作日内完成从选型到通电调试。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>场地勘察与业态判断</h3>
+          <p>确认门店面积、电力容量、网络条件与客流高峰时段，据此确定货柜数量与结算通道数。</p>
+        </article>
+        <article class="step">
+          <h3>清单确认与预算拆分</h3>
+          <p>出具设备清单与三档预算表，明确必选件与可选件，锁定交期与安装排期。</p>
+        </article>
+        <article class="step">
+          <h3>进场安装与系统联调</h3>
+          <p>货柜、结算、安防、温控设备进场安装，完成网络配置、支付通道与库存系统对接。</p>
+        </article>
+        <article class="step">
+          <h3>试运营与数据校准</h3>
+          <p>试运营 7 天，校准识别准确率与补货节奏，形成首版运营手册后转入日常经营。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 预算与互动 -->
+  <section id="budget" style="padding-top:0;">
+    <div class="container">
+      <div class="budget">
+        <div class="section-head">
+          <span class="kicker" style="color:#ffd9a8;">Budget</span>
+          <h2>常见规模无人超市的预算参考</h2>
+          <p>以下为含设备与安装的整店参考区间，不含门店装修与首批商品货款，便于快速判断投入量级。</p>
+        </div>
+        <div class="budget-grid">
+          <div class="budget-card"><b>6.8 万</b><span>30㎡ 社区小店起步配置</span></div>
+          <div class="budget-card"><b>12.5 万</b><span>45㎡ 标准社区无人店</span></div>
+          <div class="budget-card"><b>19.8 万</b><span>60㎡ 商圈混合货柜配置</span></div>
+          <div class="budget-card"><b>28 万+</b><span>100㎡ 多通道旗舰门店</span></div>
+        </div>
+        <div class="budget-actions">
+          <button class="btn btn-light" id="copyLink">复制本页方案链接</button>
+          <button class="btn btn-outline" id="savePlan" aria-pressed="false">收藏本方案</button>
+          <button class="btn btn-outline" id="shareBtn">分享给同事</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>采购方案常见问题</h2>
+        <p>关于设备选型、预算与售后的高频疑问，点击展开查看详细说明。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>无人超市产品采购方案中哪些设备不能省预算？</summary>
+          <div class="faq-body">结算终端与安防监控是底线配置。结算异常会直接中断交易，监控缺失则带来货损风险，这两项建议选择成熟型号并保留一年以上质保，其余展示类设备可以按阶段追加。</div>
+        </details>
+        <details class="faq">
+          <summary>一套方案能同时适配社区店和商圈店吗？</summary>
+          <div class="faq-body">核心设备通用，差别在于货柜数量与品类结构。社区店偏重启闭与敞开混合柜，陈列日用品；商圈店可增加展示型货柜与文创陈列区，结算通道通常需扩展为双通道。</div>
+        </details>
+        <details class="faq">
+          <summary>设备之间的系统协议能统一吗？</summary>
+          <div class="faq-body">采购前应确认是否支持统一的数据接口与远程运维平台。若各家品牌协议不一，后期补货看板与库存系统对接成本会明显上升，建议在清单阶段就明确接口标准。</div>
+        </details>
+        <details class="faq">
+          <summary>采购后多久可以投入使用？</summary>
+          <div class="faq-body">标准交付周期约 15 个工作日，包含进场安装、系统联调与 7 天试运营。若门店需改造电路或网络，准备时间需相应延长。</div>
+        </details>
+        <details class="faq">
+          <summary>后期补货和维修由谁负责？</summary>
+          <div class="faq-body">可自行组队补货，也可选择代运营服务。设备端支持远程故障监测，常见问题可远程处理，硬件故障按清单约定的响应时效上门更换。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Contact</span>
+        <h2>把你的门店条件交给我们</h2>
+        <p>告诉我们面积、位置与预算区间，我们会在一个工作日内返回一份定制的无人超市产品采购方案。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-panel">
+          <h3>采购咨询通道</h3>
+          <ul class="info-list">
+            <li><span class="lab">咨询热线</span><span class="val">400-880-6688</span></li>
+            <li><span class="lab">方案邮箱</span><span class="val">plan@wurenchaoshi.cn</span></li>
+            <li><span class="lab">服务时间</span><span class="val">周一至周六 9:00 — 18:30</span></li>
+            <li><span class="lab">交付区域</span><span class="val">华东、华南、华北主要城市</span></li>
+            <li><span class="lab">快速响应</span><span class="val">远程诊断 24 小时内答复</span></li>
+          </ul>
+        </div>
+        <figure class="contact-figure">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80" alt="无人超市门店货架陈列与整洁的购物通道" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>芯选智便利</h4>
+        <p>专注无人超市产品采购方案与智能无人零售设备配置，提供选型、预算、安装与运维的一体化支持，帮助小型零售门店以可控成本完成无人化升级。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#scheme">方案要点</a></li>
+          <li><a href="#list">采购清单</a></li>
+          <li><a href="#flow">落地流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关服务</h4>
+        <ul>
+          <li>整店设备清单定制</li>
+          <li>智能货柜品牌比选</li>
+          <li>结算与安防系统联调</li>
+          <li>远程运维与补货看板</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 芯选智便利 · 无人超市产品采购方案</span>
+      <span>浙ICP备2026008877号 · 更新于 2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 品类筛选 + 搜索 */
+  var catBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput = document.getElementById('prodSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .prod'));
+  var emptyTip = document.getElementById('filterEmpty');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentCat === 'all' || cat === currentCat);
+      var matchKw = (!kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1);
+      var show = matchCat && matchKw;
+      card.classList.toggle('hide', !show);
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  catBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      catBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-label', liked ? '已点赞，点击取消' : '点赞该设备');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function ok(){ showToast('方案链接已复制到剪贴板'); }
+    function fail(){ showToast('复制失败，请手动复制地址栏链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(ok).catch(fail);
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); ok(); }catch(e){ fail(); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 收藏状态切换 */
+  var saveBtn = document.getElementById('savePlan');
+  saveBtn.addEventListener('click', function(){
+    var saved = saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '已收藏本方案 ✓' : '收藏本方案';
+    showToast(saved ? '方案已加入你的收藏列表' : '已取消收藏');
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'无人超市产品采购方案', text:'一份可落地的无人超市设备采购清单与预算参考', url:url})
+        .then(function(){ showToast('已调起系统分享'); })
+        .catch(function(){ showToast('分享已取消，可复制链接发送给同事'); });
+    }else{
+      showToast('请复制页面链接，发送给同事或微信好友');
+    }
+  });
+
+  /* FAQ 单项展开可保持多项独立，无需额外逻辑 */
+})();
+</script>
+</body>
+</html>
